@@ -4,11 +4,11 @@ go 1.26.6
 
 require (
 	github.com/0magnet/afero v1.15.1-0.20261003211811-482680d00992
-	github.com/0magnet/desk v0.0.3-0.20261128142538-b2b6253d6505
-	github.com/0magnet/desk/panes v0.0.1-0.20261128142538-b2b6253d6505
-	github.com/0magnet/pisano v0.0.0-20261127152908-1fb3ca5c4a2d
+	github.com/0magnet/desk v0.0.3-0.20261130171122-1f1273fd61f2
+	github.com/0magnet/desk/panes v0.0.1-0.20261130171122-1f1273fd61f2
+	github.com/0magnet/pisano v0.0.0-20261128143238-3ee32bafb1bb
 	github.com/0magnet/sh/v3 v3.13.2-0.20261024150911-145e01c63128
-	github.com/0magnet/websh v0.0.1-0.20261127152643-e0ef78b89e16
+	github.com/0magnet/websh v0.0.1-0.20261128195057-47d4c20aba7c
 	github.com/charmbracelet/colorprofile v0.4.3
 )
 
@@ -18,7 +18,7 @@ require (
 )
 
 require (
-	github.com/0magnet/bottle v0.0.1-0.20261127013808-02b522ecff04 // indirect
+	github.com/0magnet/bottle v0.0.1-0.20261128194400-933074d2002b // indirect
 	github.com/0magnet/coloredcobra v1.0.4-0.20261012213101-faa6bd8f94c5 // indirect
 	github.com/fatih/color v1.19.0 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
