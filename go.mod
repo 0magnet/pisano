@@ -8,13 +8,13 @@ require (
 )
 
 require (
-	github.com/0magnet/bubbletea/v2 v2.0.9-0.20261004194435-f5a3ab217440
-	github.com/0magnet/calvin v0.0.1-0.20261125222219-4228c77b6748
+	charm.land/bubbletea/v2 v2.2.1-0.20261130115943-61462ec8dab9
+	github.com/0magnet/calvin v0.0.1-0.20261202204712-d5f13fc85265
 )
 
 require (
-	github.com/0magnet/coloredcobra v1.0.4-0.20261012213101-faa6bd8f94c5 // indirect
 	github.com/fatih/color v1.19.0 // indirect
+	github.com/ivanpirog/coloredcobra v1.0.2-0.20261108023330-9f19e1d2ab67 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
 )
 
