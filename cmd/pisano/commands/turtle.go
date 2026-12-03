@@ -28,7 +28,7 @@ var turtleCmd = func() *cobra.Command {
 	)
 	cmd := &cobra.Command{
 		Use:   "turtle",
-		Short: "render left/right turtle paths",
+		Short: "left/right turtle paths",
 		Long: `Read each term as an instruction: odd turns left and steps forward, even
 turns right and steps forward, zero does neither.
 

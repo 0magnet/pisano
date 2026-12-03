@@ -22,6 +22,7 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 	"github.com/charmbracelet/colorprofile"
+	"github.com/fatih/color"
 
 	"github.com/0magnet/afero"
 	"github.com/0magnet/websh/shell"
@@ -41,11 +42,25 @@ func Register() {
 
 	shell.RegisterApplet("pisano", "Pisano period designs (try: pisano tui)",
 		func(ctx context.Context, s *shell.Shell, hc *interp.HandlerContext, args []string) int {
+			shareTerminal(hc)
 			// websh strips the command name, and cobra expects it gone too.
 			return commands.Run(
 				commands.WithHost(ctx, hostFor(s, hc)),
 				args, hc.Stdout, hc.Stderr)
 		})
+}
+
+// shareTerminal tells the color code what the shell knows and the process does
+// not. websh keeps TERM and NO_COLOR in the interpreter's environment, which
+// is not os.Environ, so coloredcobra saw neither and decided its stdout was not
+// a terminal: the help came out plain although the page draws ANSI. The standard
+// toolchain decides once at init from the process environment, so fatih/color
+// is set directly as well.
+func shareTerminal(hc *interp.HandlerContext) {
+	term, noColor := hc.Env.Get("TERM").String(), hc.Env.Get("NO_COLOR").String()
+	_ = os.Setenv("TERM", term)        //nolint:errcheck // a failed Setenv leaves the help plain, which is the old behavior
+	_ = os.Setenv("NO_COLOR", noColor) //nolint:errcheck // as above
+	color.NoColor = noColor != "" || term == "" || term == "dumb"
 }
 
 // hostFor answers the three questions the commands ask, for one invocation.

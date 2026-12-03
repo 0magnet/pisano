@@ -18,19 +18,9 @@ import (
 var RootCmd = &cobra.Command{
 	Use:   "pisano <command>",
 	Short: "designs from reducing an integer sequence modulo m",
-	Long: `pisano — the designs that fall out of reducing an integer sequence modulo m
-
-Reduce a sequence mod m and the remainders repeat; the length of the repeat is
-the Pisano period. Two constructions draw it:
-
-  circle   space m points around a circle and join them in the order the
-           remainders appear
-  turtle   read each term as a turn — odd left, even right, zero neither — and
-           walk it
-
-Both consume the same period, so neither can disagree with the arithmetic.
-Which sequence gets reduced is a flag: nothing about either construction is
-particular to Fibonacci.`,
+	Long: `Reduce a sequence mod m and the remainders repeat; the length of the repeat
+is the Pisano period. circle and turtle both draw that one period, and the
+sequence is a flag. Try: pisano tui`,
 	SilenceErrors: true,
 	SilenceUsage:  true,
 	Run: func(cmd *cobra.Command, _ []string) {
@@ -49,6 +39,10 @@ func init() {
 		borderCmd,
 		axisscanCmd,
 	)
+	// The listing is for the commands; cobra's own two would add a line each
+	// for something --help already does.
+	RootCmd.CompletionOptions.DisableDefaultCmd = true
+	RootCmd.SetHelpCommand(&cobra.Command{Hidden: true})
 }
 
 // Execute runs the command tree against the process.

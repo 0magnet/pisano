@@ -30,10 +30,9 @@ import (
 	"github.com/0magnet/pisano/web/app"
 )
 
-// The terminal opens at a prompt and nothing else. What the page is and what
-// to try are on the header above it, where they can be read without being
-// scrolled away by the first command.
-const greeting = ""
+// What the terminal shows once the opening tui is left: a pointer at the help.
+// The tui takes the whole screen first, so this is what q returns you to.
+const greeting = "try: pisano --help   (pisano tui --random to watch again)\r\n"
 
 func main() {
 	if el := js.Global().Get("document").Call("getElementById", "desktop"); el.Truthy() {
@@ -44,6 +43,11 @@ func main() {
 	// up, as though typed, so what ran is on the screen rather than only in the
 	// address bar.
 	linked := linkedCommands()
+	// With no link of its own the page opens on the tui at a random odd modulus.
+	// q or Ctrl-C leaves it for the prompt, where everything else is typed.
+	if len(linked) == 0 {
+		linked = []string{"pisano tui --random"}
+	}
 
 	desk.Register(desk.App{
 		Name:      "term",

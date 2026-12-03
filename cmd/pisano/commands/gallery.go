@@ -28,7 +28,7 @@ var galleryCmd = func() *cobra.Command {
 	)
 	cmd := &cobra.Command{
 		Use:   "gallery",
-		Short: "build one HTML page holding every figure",
+		Short: "one HTML page of every figure",
 		Long: `Build a single self-contained page holding every figure, in the order the
 constructions are usually introduced, and write the same figures out as
 standalone SVG sheets.

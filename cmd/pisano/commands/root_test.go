@@ -133,3 +133,17 @@ func TestOutputPathDoesNotLeak(t *testing.T) {
 		t.Errorf("-o leaked: the design went to a file instead of stdout\n%s", out)
 	}
 }
+
+func TestTuiRandomFlag(t *testing.T) {
+	opt, code, out := runWith(t, "tui", "--random")
+	if code != 0 || !opt.Random {
+		t.Fatalf("--random: code %d random %v: %s", code, opt.Random, out)
+	}
+	if _, code, _ := runWith(t, "tui", "--random", "--mod", "9"); code == 0 {
+		t.Fatal("--random with --mod should be refused")
+	}
+	// And it must not stick for the next command in the same process.
+	if opt, _, _ := runWith(t, "tui", "--mod", "9"); opt.Random {
+		t.Fatal("--random survived into the next run")
+	}
+}

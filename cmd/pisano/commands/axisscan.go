@@ -18,7 +18,7 @@ var axisscanCmd = func() *cobra.Command {
 	)
 	cmd := &cobra.Command{
 		Use:   "axisscan",
-		Short: "tabulate what a 3D turtle path does seen down its own axis, for every modulus",
+		Short: "3D turtle paths seen down their own axis",
 		Long: `Tabulate what a 3D turtle path does, for every modulus.
 
 The question it answers: looking down the path's own axis, the way you would

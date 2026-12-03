@@ -24,7 +24,7 @@ var circleCmd = func() *cobra.Command {
 	)
 	cmd := &cobra.Command{
 		Use:   "circle",
-		Short: "render circular chord designs",
+		Short: "circular chord designs",
 		Long: `Space m points evenly around a circle, label them with the possible
 remainders, and join them in the order the remainders appear.
 

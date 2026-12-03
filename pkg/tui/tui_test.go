@@ -3,6 +3,7 @@
 package tui
 
 import (
+	"math/rand/v2"
 	"strings"
 	"testing"
 	"time"
@@ -535,5 +536,32 @@ func TestCycleStepDefaultsAndFloors(t *testing.T) {
 		if m.mod != 6 {
 			t.Errorf("%s: modulus is %d after one dwell, want 6", tc.name, m.mod)
 		}
+	}
+}
+
+func TestRandomOddMod(t *testing.T) {
+	s := pisano.Fibonacci()
+	for i := 0; i < 50; i++ {
+		m := RandomOddMod(s, randomLo, randomHi, rand.IntN)
+		if m < randomLo || m > randomHi || m%2 == 0 {
+			t.Fatalf("got %d, want odd in [%d,%d]", m, randomLo, randomHi)
+		}
+		if pisano.Classify(pisano.Compute(s, m, 0).Terms).Closed {
+			t.Fatalf("modulus %d has a closed path although open ones exist", m)
+		}
+	}
+	// An even lower bound is rounded up, and an empty range still answers.
+	if m := RandomOddMod(s, 6, 8, func(n int) int { return 0 }); m%2 == 0 {
+		t.Fatalf("got even %d", m)
+	}
+	if m := RandomOddMod(s, 10, 10, rand.IntN); m < 1 {
+		t.Fatalf("got %d", m)
+	}
+}
+
+func TestNewRandom(t *testing.T) {
+	m := New(Options{Seq: "fib", Mod: 25, Random: true})
+	if m.mod%2 == 0 || m.mod < randomLo || m.mod > randomHi {
+		t.Fatalf("random start gave modulus %d", m.mod)
 	}
 }
