@@ -11,6 +11,7 @@ package tui
 
 import (
 	"fmt"
+	"math/rand/v2"
 	"time"
 
 	"github.com/0magnet/pisano/pkg/pisano"
@@ -183,6 +184,7 @@ type Options struct {
 	Circle bool
 	Paused bool
 	Cycle  time.Duration // advance the modulus on its own every so often
+	Random bool          // start on a random odd modulus, overriding Mod
 
 	// Step is how far --cycle moves the modulus each time, default 1.
 	//
@@ -242,8 +244,43 @@ func New(opt Options) Model {
 	}
 	m.cycleEvery = int(opt.Cycle / frame)
 	m.cycleStep = max(1, opt.Step)
+	if opt.Random {
+		m.mod = RandomOddMod(m.sequence(), randomLo, randomHi, rand.IntN)
+		m.noMod = false
+	}
 	m.reload()
 	return m
+}
+
+// The range --random draws from. Below 5 there is hardly a figure, and past 99
+// the periods are long enough that a first frame takes a while to fill.
+const (
+	randomLo = 5
+	randomHi = 99
+)
+
+// RandomOddMod picks an odd modulus in [lo, hi], preferring one whose turtle
+// path never closes, since those drift and animate where a closed one just
+// retraces a box. intn is rand.IntN-shaped so a test can pin it. When no odd
+// modulus in range is open it settles for any odd one.
+func RandomOddMod(s pisano.Sequence, lo, hi int, intn func(int) int) int {
+	if lo%2 == 0 {
+		lo++
+	}
+	var odd, open []int
+	for m := lo; m <= hi; m += 2 {
+		odd = append(odd, m)
+		if !pisano.Classify(pisano.Compute(s, m, 0).Terms).Closed {
+			open = append(open, m)
+		}
+	}
+	if len(odd) == 0 {
+		return max(1, lo)
+	}
+	if len(open) > 0 {
+		return open[intn(len(open))]
+	}
+	return odd[intn(len(odd))]
 }
 
 // sequence builds the currently selected sequence.

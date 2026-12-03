@@ -15,7 +15,7 @@ var periodCmd = func() *cobra.Command {
 	)
 	cmd := &cobra.Command{
 		Use:   "period",
-		Short: "print the repeating block for a modulus",
+		Short: "the repeating block for a modulus",
 		Long: `Print the repeating block of a sequence reduced modulo m.
 
 The Fibonacci numbers mod m always repeat, and the length of the repeat is the

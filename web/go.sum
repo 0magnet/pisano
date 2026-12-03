@@ -10,8 +10,8 @@ github.com/0magnet/desk v0.0.3-0.20261203052101-0a4a809ade9c h1:fAY4phx7muarqYDv
 github.com/0magnet/desk v0.0.3-0.20261203052101-0a4a809ade9c/go.mod h1:79D7AG6U8xqPBB0xgvP2FfuYUzsFp9nKlQ9Zn1V0zMQ=
 github.com/0magnet/desk/panes v0.0.1-0.20261203052101-0a4a809ade9c h1:MFEUOXN/+zgucqkP8DsFOzDJOZ1tvnyuEa3YrKx5X5A=
 github.com/0magnet/desk/panes v0.0.1-0.20261203052101-0a4a809ade9c/go.mod h1:btNRFjK9p0KIgHIwL6pWtvtvYLTUJpIKtmaturq+q1k=
-github.com/0magnet/pisano v0.0.0-20261202220812-88b654bf68a6 h1:EmDy/SxZYz+Ju0XN7nzs4va00xyiBnSLrJ9fcOyJtIU=
-github.com/0magnet/pisano v0.0.0-20261202220812-88b654bf68a6/go.mod h1:zo/AZj0+c7jt91AYstoppPMFcrzKDxMVBuUDQiaWYsk=
+github.com/0magnet/pisano v0.0.0-20261203215336-941e93073dd1 h1:1htEPCcRYVLbdBXdI/qjQW4xqTAaot7lEaP42V7WaTo=
+github.com/0magnet/pisano v0.0.0-20261203215336-941e93073dd1/go.mod h1:zo/AZj0+c7jt91AYstoppPMFcrzKDxMVBuUDQiaWYsk=
 github.com/0magnet/websh v0.0.1-0.20261203051759-8a41f7cb1952 h1:kBuE1R1wCo0U4F/79aEV24bXSSRSy6fkzBT3u5Vf/YU=
 github.com/0magnet/websh v0.0.1-0.20261203051759-8a41f7cb1952/go.mod h1:quo6tv4ohVwenb46Imv6GRJITFvZnrM30P9Tn1VKYUE=
 github.com/0magnet/winbox-go v0.0.1-0.20261202205908-4ad732ca8e93 h1:+73N80y9PtuQqt+8qYwmnKh7osCXGXY2e9ciTvhfxXM=

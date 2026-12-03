@@ -8,9 +8,10 @@ require (
 	github.com/0magnet/calvin v0.0.1-0.20261202204712-d5f13fc85265
 	github.com/0magnet/desk v0.0.3-0.20261203052101-0a4a809ade9c
 	github.com/0magnet/desk/panes v0.0.1-0.20261203052101-0a4a809ade9c
-	github.com/0magnet/pisano v0.0.0-20261202220812-88b654bf68a6
+	github.com/0magnet/pisano v0.0.0-20261203215336-941e93073dd1
 	github.com/0magnet/websh v0.0.1-0.20261203051759-8a41f7cb1952
 	github.com/charmbracelet/colorprofile v0.4.3
+	github.com/fatih/color v1.19.0
 	mvdan.cc/sh/v3 v3.15.0
 )
 
@@ -27,7 +28,6 @@ require (
 	github.com/clipperhouse/displaywidth v0.11.0 // indirect
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
-	github.com/fatih/color v1.19.0
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/itchyny/gojq v0.12.20 // indirect
 	github.com/itchyny/timefmt-go v0.1.9 // indirect

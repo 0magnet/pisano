@@ -27,11 +27,12 @@ var tuiCmd = func() *cobra.Command {
 		paused bool
 		cycle  time.Duration
 		step   int
+		random bool
 	)
 	cmd := &cobra.Command{
 		Use:     "tui",
 		Aliases: []string{"watch"},
-		Short:   "watch the designs draw themselves",
+		Short:   "watch the designs draw themselves live",
 		Long: `Open the designs in the alternate screen and watch them being drawn.
 
 The walk never finishes. An open path drifts forever, so the camera follows its
@@ -52,12 +53,16 @@ follows the head like a comet.
 Press o to jump to the next modulus whose path never closes, and space to hold
 it still once it has drawn something worth looking at.
 
+--random starts on a random odd modulus from 5 to 99, drawn from those whose
+path never closes, so each run opens on a different drifting figure.
+
 --cycle steps through the moduli on its own. Prefer it to a shell loop around
 the whole program: a full-screen program puts the terminal in raw mode, where
 Ctrl-C is a keystroke rather than a signal, so a loop of them is caught one
 instance at a time. This command refuses to start without a terminal for the
 same reason.`,
 		Example: `  pisano tui
+  pisano tui --random
   pisano tui --mod 25
   pisano tui --seq lucas --mod 47 --speed 8
   pisano tui --circle --mod 10
@@ -71,6 +76,7 @@ same reason.`,
 	cmd.Flags().StringVarP(&seq, "seq", "s", "fib", "sequence: fib, lucas, tri, nat, prime")
 	cmd.Flags().IntVarP(&mul, "mul", "k", 1, "multiply the Fibonacci sequence by this")
 	cmd.Flags().IntVarP(&mod, "mod", "m", 25, "modulus to start on")
+	cmd.Flags().BoolVar(&random, "random", false, "start on a random odd modulus from 5 to 99, preferring open paths")
 	cmd.Flags().BoolVar(&noMod, "no-mod", false, "start with no modulus at all")
 	cmd.Flags().IntVarP(&speed, "speed", "r", 4, "path steps drawn per frame")
 	cmd.Flags().IntVar(&maxPts, "max-points", 60000, "stop extending an open path past this many points")
@@ -83,6 +89,8 @@ same reason.`,
 	cmd.Flags().BoolVar(&paused, "paused", false, "start paused")
 	cmd.Flags().DurationVar(&cycle, "cycle", 0, "step to the next modulus this often, e.g. 5s")
 	cmd.Flags().IntVar(&step, "step", 1, "how far --cycle moves the modulus; 2 from an odd start visits only odd moduli")
+
+	cmd.MarkFlagsMutuallyExclusive("random", "mod", "no-mod")
 
 	cmd.RunE = func(cc *cobra.Command, _ []string) error {
 		h := hostFrom(cc.Context())
@@ -108,6 +116,7 @@ same reason.`,
 			Paused: paused,
 			Cycle:  cycle,
 			Step:   step,
+			Random: random,
 		})
 	}
 	return cmd

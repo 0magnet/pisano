@@ -27,7 +27,7 @@ var borderCmd = func() *cobra.Command {
 	)
 	cmd := &cobra.Command{
 		Use:   "border",
-		Short: "build a border out of turtle figures",
+		Short: "compose a border from turtle figures",
 		Long: `Compose a border from three figures: one running across the top and bottom,
 one running down the sides, and one closed figure at the corners.
 

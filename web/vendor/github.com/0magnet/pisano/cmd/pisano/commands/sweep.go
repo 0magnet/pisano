@@ -17,7 +17,7 @@ var sweepCmd = func() *cobra.Command {
 	)
 	cmd := &cobra.Command{
 		Use:   "sweep",
-		Short: "tabulate periods, symmetry and path shape across many moduli",
+		Short: "table of periods and path shapes",
 		Long: `Measure a sequence across every modulus up to --max.
 
 This is where the two open questions get tested. Every Fibonacci Pisano period
