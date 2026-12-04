@@ -6,10 +6,10 @@ require (
 	charm.land/bubbletea/v2 v2.2.1-0.20261130115943-61462ec8dab9
 	github.com/0magnet/afero v1.15.1-0.20261003211811-482680d00992
 	github.com/0magnet/calvin v0.0.1-0.20261202204712-d5f13fc85265
-	github.com/0magnet/desk v0.0.3-0.20261204024412-0ab1f6e72050
-	github.com/0magnet/desk/panes v0.0.1-0.20261204024412-0ab1f6e72050
-	github.com/0magnet/pisano v0.0.0-20261204024331-b294f9d4887c
-	github.com/0magnet/websh v0.0.1-0.20261204024156-b5605da3906a
+	github.com/0magnet/desk v0.0.3-0.20261204061106-6d00b9ece7c8
+	github.com/0magnet/desk/panes v0.0.1-0.20261204061106-6d00b9ece7c8
+	github.com/0magnet/pisano v0.0.0-20261204025204-1bdd807c9ea1
+	github.com/0magnet/websh v0.0.1-0.20261204025519-d2e7d2746ed4
 	github.com/charmbracelet/colorprofile v0.4.3
 	github.com/fatih/color v1.19.0
 	mvdan.cc/sh/v3 v3.15.0
