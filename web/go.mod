@@ -6,21 +6,21 @@ require (
 	charm.land/bubbletea/v2 v2.2.1-0.20261130115943-61462ec8dab9
 	github.com/0magnet/afero v1.15.1-0.20261003211811-482680d00992
 	github.com/0magnet/calvin v0.0.1-0.20261202204712-d5f13fc85265
-	github.com/0magnet/desk v0.0.3-0.20261203052101-0a4a809ade9c
-	github.com/0magnet/desk/panes v0.0.1-0.20261203052101-0a4a809ade9c
-	github.com/0magnet/pisano v0.0.0-20261203215336-941e93073dd1
-	github.com/0magnet/websh v0.0.1-0.20261203051759-8a41f7cb1952
+	github.com/0magnet/desk v0.0.3-0.20261204024412-0ab1f6e72050
+	github.com/0magnet/desk/panes v0.0.1-0.20261204024412-0ab1f6e72050
+	github.com/0magnet/pisano v0.0.0-20261204024331-b294f9d4887c
+	github.com/0magnet/websh v0.0.1-0.20261204024156-b5605da3906a
 	github.com/charmbracelet/colorprofile v0.4.3
 	github.com/fatih/color v1.19.0
 	mvdan.cc/sh/v3 v3.15.0
 )
 
 require (
-	github.com/0magnet/bottle v0.0.1-0.20261128194400-933074d2002b // indirect
+	github.com/0magnet/bottle v0.0.1-0.20261204021256-be1e37790308 // indirect
 	github.com/0magnet/winbox-go v0.0.1-0.20261202205908-4ad732ca8e93 // indirect
-	github.com/0magnet/xterm-go v0.0.1-0.20261123110635-ef9c274ca8f7 // indirect
+	github.com/0magnet/xterm-go v0.0.1-0.20261203195939-e75915bb1d28 // indirect
 	github.com/benhoyt/goawk v1.32.0 // indirect
-	github.com/charmbracelet/ultraviolet v0.0.0-20261125122737-8ed499892fb4 // indirect
+	github.com/charmbracelet/ultraviolet v0.0.0-20261203123114-9eea7fdaf975 // indirect
 	github.com/charmbracelet/x/ansi v0.12.0 // indirect
 	github.com/charmbracelet/x/term v0.2.2 // indirect
 	github.com/charmbracelet/x/termios v0.1.1 // indirect
