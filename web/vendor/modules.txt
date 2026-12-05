@@ -6,18 +6,18 @@ charm.land/bubbletea/v2
 github.com/0magnet/afero
 github.com/0magnet/afero/internal/common
 github.com/0magnet/afero/mem
-# github.com/0magnet/bottle v0.0.1-0.20261204021256-be1e37790308
+# github.com/0magnet/bottle v0.0.1-0.20261204170620-754a3da38e36
 ## explicit; go 1.24
 github.com/0magnet/bottle/proc
 # github.com/0magnet/calvin v0.0.1-0.20261202204712-d5f13fc85265
 ## explicit; go 1.26.0
 github.com/0magnet/calvin
 github.com/0magnet/calvin/clihelp
-# github.com/0magnet/desk v0.0.3-0.20261204061106-6d00b9ece7c8
+# github.com/0magnet/desk v0.0.3-0.20261205143724-55064eac5920
 ## explicit; go 1.26.6
 github.com/0magnet/desk
 github.com/0magnet/desk/dom
-# github.com/0magnet/desk/panes v0.0.1-0.20261204061106-6d00b9ece7c8
+# github.com/0magnet/desk/panes v0.0.1-0.20261205143724-55064eac5920
 ## explicit; go 1.27.0
 github.com/0magnet/desk/panes/files
 github.com/0magnet/desk/panes/hostauth
@@ -25,13 +25,13 @@ github.com/0magnet/desk/panes/hostfs
 github.com/0magnet/desk/panes/hostproto
 github.com/0magnet/desk/panes/term
 github.com/0magnet/desk/panes/viewer
-# github.com/0magnet/pisano v0.0.0-20261204025204-1bdd807c9ea1
+# github.com/0magnet/pisano v0.0.0-20261205143706-74b476118c76
 ## explicit; go 1.26.6
 github.com/0magnet/pisano/cmd/pisano/commands
 github.com/0magnet/pisano/pkg/border
 github.com/0magnet/pisano/pkg/pisano
 github.com/0magnet/pisano/pkg/tui
-# github.com/0magnet/websh v0.0.1-0.20261204025519-d2e7d2746ed4
+# github.com/0magnet/websh v0.0.1-0.20261205143449-6b89c1747989
 ## explicit; go 1.27.0
 github.com/0magnet/websh/progressive
 github.com/0magnet/websh/shell
@@ -42,7 +42,7 @@ github.com/0magnet/websh/widget
 # github.com/0magnet/winbox-go v0.0.1-0.20261202205908-4ad732ca8e93
 ## explicit; go 1.26.0
 github.com/0magnet/winbox-go
-# github.com/0magnet/xterm-go v0.0.1-0.20261203195939-e75915bb1d28
+# github.com/0magnet/xterm-go v0.0.1-0.20261204230106-4893855c23a6
 ## explicit; go 1.24
 github.com/0magnet/xterm-go
 github.com/0magnet/xterm-go/vt
@@ -57,7 +57,7 @@ github.com/benhoyt/goawk/parser
 # github.com/charmbracelet/colorprofile v0.4.3
 ## explicit; go 1.25.0
 github.com/charmbracelet/colorprofile
-# github.com/charmbracelet/ultraviolet v0.0.0-20261203123114-9eea7fdaf975
+# github.com/charmbracelet/ultraviolet v0.0.0-20261204153200-39a299002c94
 ## explicit; go 1.26.0
 github.com/charmbracelet/ultraviolet
 # github.com/charmbracelet/x/ansi v0.12.0
