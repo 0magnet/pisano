@@ -8,11 +8,12 @@ require (
 )
 
 require (
-	charm.land/bubbletea/v2 v2.2.1-0.20261130115943-61462ec8dab9
-	github.com/0magnet/calvin v0.0.1-0.20261202204712-d5f13fc85265
+	charm.land/bubbletea/v2 v2.3.0
+	github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a
 )
 
 require (
+	github.com/bits-and-blooms/bitset v1.30.0 // indirect
 	github.com/fatih/color v1.19.0 // indirect
 	github.com/ivanpirog/coloredcobra v1.0.2-0.20261108023330-9f19e1d2ab67 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
@@ -36,10 +37,10 @@ require (
 	// 3m0s, timing out". Nothing here needs what the newer versions added, and
 	// the browser build is not worth losing over it. charmbracelet/x/ansi
 	// follows it down: v0.11.8 is the release that requires the newer one.
-	github.com/mattn/go-runewidth v0.0.31 // indirect
+	github.com/mattn/go-runewidth v0.0.32 // indirect
 	github.com/muesli/cancelreader v0.2.2 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/xo/terminfo v1.3.1 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 )
