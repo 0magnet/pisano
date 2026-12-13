@@ -6,10 +6,10 @@ require (
 	charm.land/bubbletea/v2 v2.3.0
 	github.com/0magnet/afero v1.15.1-0.20261003211811-482680d00992
 	github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a
-	github.com/0magnet/desk v0.0.3-0.20261211221523-168d7eb84575
-	github.com/0magnet/desk/panes v0.0.1-0.20261211221523-168d7eb84575
-	github.com/0magnet/pisano v0.0.0-20261211221246-8ce06899f56d
-	github.com/0magnet/websh v0.0.1-0.20261211221204-fb130dd51198
+	github.com/0magnet/desk v0.0.3-0.20261213201053-290e44bb281c
+	github.com/0magnet/desk/panes v0.0.1-0.20261213201053-290e44bb281c
+	github.com/0magnet/pisano v0.0.0-20261211222415-4622d92f2837
+	github.com/0magnet/websh v0.0.1-0.20261213200722-b63c4a3a1e39
 	github.com/charmbracelet/colorprofile v0.4.3
 	github.com/fatih/color v1.19.0
 	mvdan.cc/sh/v3 v3.15.0
@@ -17,7 +17,7 @@ require (
 
 require (
 	github.com/0magnet/bottle v0.0.1-0.20261210171325-9462206cff50 // indirect
-	github.com/0magnet/winbox-go v0.0.1-0.20261209190905-4d4320174f0a // indirect
+	github.com/0magnet/winbox-go v0.0.1-0.20261213200427-0b1d68202964 // indirect
 	github.com/0magnet/xterm-go v0.0.1-0.20261204230106-4893855c23a6 // indirect
 	github.com/benhoyt/goawk v1.33.0 // indirect
 	github.com/bits-and-blooms/bitset v1.30.0 // indirect
