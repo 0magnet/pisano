@@ -6,18 +6,18 @@ charm.land/bubbletea/v2
 github.com/0magnet/afero
 github.com/0magnet/afero/internal/common
 github.com/0magnet/afero/mem
-# github.com/0magnet/bottle v0.0.1-0.20261210171325-9462206cff50
+# github.com/0magnet/bottle v0.0.1-0.20261215212404-2f365bc61770
 ## explicit; go 1.24
 github.com/0magnet/bottle/proc
 # github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a
 ## explicit; go 1.26.0
 github.com/0magnet/calvin
 github.com/0magnet/calvin/clihelp
-# github.com/0magnet/desk v0.0.3-0.20261214230256-6ab6c3622d8a
+# github.com/0magnet/desk v0.0.3-0.20261216013104-5f5da2e5cdf4
 ## explicit; go 1.26.6
 github.com/0magnet/desk
 github.com/0magnet/desk/dom
-# github.com/0magnet/desk/panes v0.0.1-0.20261214230256-6ab6c3622d8a
+# github.com/0magnet/desk/panes v0.0.1-0.20261216013104-5f5da2e5cdf4
 ## explicit; go 1.27.0
 github.com/0magnet/desk/panes/files
 github.com/0magnet/desk/panes/hostauth
@@ -25,13 +25,13 @@ github.com/0magnet/desk/panes/hostfs
 github.com/0magnet/desk/panes/hostproto
 github.com/0magnet/desk/panes/term
 github.com/0magnet/desk/panes/viewer
-# github.com/0magnet/pisano v0.0.0-20261213201810-1c52286bd4ad
+# github.com/0magnet/pisano v0.0.0-20261216012801-354513310ffd
 ## explicit; go 1.26.6
 github.com/0magnet/pisano/cmd/pisano/commands
 github.com/0magnet/pisano/pkg/border
 github.com/0magnet/pisano/pkg/pisano
 github.com/0magnet/pisano/pkg/tui
-# github.com/0magnet/websh v0.0.1-0.20261214225938-a0cac2c52995
+# github.com/0magnet/websh v0.0.1-0.20261216012648-66368c7fc3bf
 ## explicit; go 1.27.0
 github.com/0magnet/websh/progressive
 github.com/0magnet/websh/shell
@@ -39,7 +39,7 @@ github.com/0magnet/websh/shell/browser
 github.com/0magnet/websh/shell/sed
 github.com/0magnet/websh/web
 github.com/0magnet/websh/widget
-# github.com/0magnet/winbox-go v0.0.1-0.20261214225638-9c95b10f1c59
+# github.com/0magnet/winbox-go v0.0.1-0.20261216012342-f688cfcae4d1
 ## explicit; go 1.26.0
 github.com/0magnet/winbox-go
 github.com/0magnet/winbox-go/wm
@@ -64,7 +64,7 @@ github.com/charmbracelet/colorprofile
 # github.com/charmbracelet/ultraviolet v0.0.0-20261204153200-39a299002c94
 ## explicit; go 1.26.0
 github.com/charmbracelet/ultraviolet
-# github.com/charmbracelet/x/ansi v0.12.0
+# github.com/charmbracelet/x/ansi v0.12.1
 ## explicit; go 1.24.2
 github.com/charmbracelet/x/ansi
 github.com/charmbracelet/x/ansi/iterm2
@@ -95,7 +95,7 @@ github.com/fatih/color
 # github.com/inconshreveable/mousetrap v1.1.0
 ## explicit; go 1.18
 github.com/inconshreveable/mousetrap
-# github.com/itchyny/gojq v0.12.20
+# github.com/itchyny/gojq v0.12.21
 ## explicit; go 1.24.0
 github.com/itchyny/gojq
 # github.com/itchyny/timefmt-go v0.1.9
