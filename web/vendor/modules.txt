@@ -13,11 +13,11 @@ github.com/0magnet/bottle/proc
 ## explicit; go 1.26.0
 github.com/0magnet/calvin
 github.com/0magnet/calvin/clihelp
-# github.com/0magnet/desk v0.0.3-0.20261218113513-f13fbc7b8ca6
+# github.com/0magnet/desk v0.0.3-0.20261220110343-47cef23404a5
 ## explicit; go 1.26.6
 github.com/0magnet/desk
 github.com/0magnet/desk/dom
-# github.com/0magnet/desk/panes v0.0.1-0.20261218113513-f13fbc7b8ca6
+# github.com/0magnet/desk/panes v0.0.1-0.20261220110343-47cef23404a5
 ## explicit; go 1.27.0
 github.com/0magnet/desk/panes/files
 github.com/0magnet/desk/panes/hostauth
@@ -25,13 +25,13 @@ github.com/0magnet/desk/panes/hostfs
 github.com/0magnet/desk/panes/hostproto
 github.com/0magnet/desk/panes/term
 github.com/0magnet/desk/panes/viewer
-# github.com/0magnet/pisano v0.0.0-20261217120330-70de77ea8ab0
+# github.com/0magnet/pisano v0.0.0-20261218114424-46bcb742da38
 ## explicit; go 1.26.6
 github.com/0magnet/pisano/cmd/pisano/commands
 github.com/0magnet/pisano/pkg/border
 github.com/0magnet/pisano/pkg/pisano
 github.com/0magnet/pisano/pkg/tui
-# github.com/0magnet/websh v0.0.1-0.20261218113259-5cb99baf06ef
+# github.com/0magnet/websh v0.0.1-0.20261220110126-2a0faf16a21c
 ## explicit; go 1.27.0
 github.com/0magnet/websh/progressive
 github.com/0magnet/websh/shell
@@ -39,7 +39,7 @@ github.com/0magnet/websh/shell/browser
 github.com/0magnet/websh/shell/sed
 github.com/0magnet/websh/web
 github.com/0magnet/websh/widget
-# github.com/0magnet/winbox-go v0.0.1-0.20261218113006-34bc22a8dde2
+# github.com/0magnet/winbox-go v0.0.1-0.20261220105825-0c41a09911c2
 ## explicit; go 1.26.0
 github.com/0magnet/winbox-go
 github.com/0magnet/winbox-go/wm
