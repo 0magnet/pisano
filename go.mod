@@ -13,7 +13,7 @@ require (
 )
 
 require (
-	github.com/bits-and-blooms/bitset v1.30.0 // indirect
+	github.com/bits-and-blooms/bitset v1.30.1 // indirect
 	github.com/fatih/color v1.19.0 // indirect
 	github.com/ivanpirog/coloredcobra v1.0.2-0.20261108023330-9f19e1d2ab67 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
