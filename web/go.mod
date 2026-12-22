@@ -6,10 +6,10 @@ require (
 	charm.land/bubbletea/v2 v2.4.1
 	github.com/0magnet/afero v1.15.1-0.20261003211811-482680d00992
 	github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a
-	github.com/0magnet/desk v0.0.3-0.20261221131939-008a494c2359
-	github.com/0magnet/desk/panes v0.0.1-0.20261221131939-008a494c2359
-	github.com/0magnet/pisano v0.0.0-20261221131941-a1fdfd783800
-	github.com/0magnet/websh v0.0.1-0.20261221131710-d912aa53ccca
+	github.com/0magnet/desk v0.0.3-0.20261222125646-b2c5589619b1
+	github.com/0magnet/desk/panes v0.0.1-0.20261222125646-b2c5589619b1
+	github.com/0magnet/pisano v0.0.0-20261222125052-ec468c70a23f
+	github.com/0magnet/websh v0.0.1-0.20261222125439-3aa065b74dd6
 	github.com/charmbracelet/colorprofile v0.4.3
 	github.com/fatih/color v1.19.0
 	mvdan.cc/sh/v3 v3.15.0
@@ -17,12 +17,12 @@ require (
 
 require (
 	github.com/0magnet/bottle v0.0.1-0.20261215212404-2f365bc61770 // indirect
-	github.com/0magnet/winbox-go v0.0.1-0.20261221131509-2b2d039446c3 // indirect
-	github.com/0magnet/xterm-go v0.0.1-0.20261204230106-4893855c23a6 // indirect
+	github.com/0magnet/winbox-go v0.0.1-0.20261222125218-464c8dbe061c // indirect
+	github.com/0magnet/xterm-go v0.0.1-0.20261222043803-6fa4fe1f35f3 // indirect
 	github.com/benhoyt/goawk v1.33.0 // indirect
 	github.com/bits-and-blooms/bitset v1.30.1 // indirect
 	github.com/charmbracelet/ultraviolet v0.0.0-20261216112014-4a8c41abade1 // indirect
-	github.com/charmbracelet/x/ansi v0.12.1 // indirect
+	github.com/charmbracelet/x/ansi v0.12.2 // indirect
 	github.com/charmbracelet/x/term v0.2.2 // indirect
 	github.com/charmbracelet/x/termios v0.1.1 // indirect
 	github.com/charmbracelet/x/windows v0.2.2 // indirect
@@ -33,7 +33,7 @@ require (
 	github.com/itchyny/gojq v0.12.21 // indirect
 	github.com/itchyny/timefmt-go v0.1.9 // indirect
 	github.com/ivanpirog/coloredcobra v1.0.2-0.20261108023330-9f19e1d2ab67 // indirect
-	github.com/lucasb-eyer/go-colorful v1.4.1 // indirect
+	github.com/lucasb-eyer/go-colorful v1.5.0 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
 	// Held here: from v0.0.27 go-runewidth builds a width lookup table in a
@@ -42,7 +42,7 @@ require (
 	// 3m0s, timing out". Nothing here needs what the newer versions added, and
 	// the browser build is not worth losing over it. charmbracelet/x/ansi
 	// follows it down: v0.11.8 is the release that requires the newer one.
-	github.com/mattn/go-runewidth v0.0.33 // indirect
+	github.com/mattn/go-runewidth v0.0.34 // indirect
 	github.com/muesli/cancelreader v0.2.2 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/spf13/cobra v1.10.2 // indirect
