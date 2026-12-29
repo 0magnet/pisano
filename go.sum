@@ -1,5 +1,5 @@
-charm.land/bubbletea/v2 v2.4.1 h1:ffowP0sl4LYVQ4iTi3EcIStTwveDREAunEGcKowMpbo=
-charm.land/bubbletea/v2 v2.4.1/go.mod h1:GJzNiZR8969YDfjt6ZXUEgtQqyT1OSzNhazhTvPUPhA=
+charm.land/bubbletea/v2 v2.4.2 h1:8gy/kFCFrVEalaWATT7x8rSxza2wxnc1j7gxiM1i2OM=
+charm.land/bubbletea/v2 v2.4.2/go.mod h1:qVjikwd5HDmxFMgqFuHDjLk9Q9drsqUPYb/JlyCu7R0=
 charm.land/cvt v1.0.0 h1:w+G3wT0fV/nty77xUGJdz8oe4poWadUVgodt5Dpw+ME=
 charm.land/cvt v1.0.0/go.mod h1:OLYWGXOZMWQ4//ZktSScq43CbXduTU/294zdknIrlRI=
 github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a h1:PQqmLJhqdNtUoPmQIcGsBvRij8mCubbR5Y8CwVsgwG0=
@@ -10,10 +10,10 @@ github.com/bits-and-blooms/bitset v1.30.3 h1:Z/DKdLNfpY0etoaHysQhZsjuRrW9htpxtXM
 github.com/bits-and-blooms/bitset v1.30.3/go.mod h1:7hO7Gc7Pp1vODcmWvKMRA9BNmbv6a/7QIWpPxHddWR8=
 github.com/charmbracelet/colorprofile v0.4.3 h1:QPa1IWkYI+AOB+fE+mg/5/4HRMZcaXex9t5KX76i20Q=
 github.com/charmbracelet/colorprofile v0.4.3/go.mod h1:/zT4BhpD5aGFpqQQqw7a+VtHCzu+zrQtt1zhMt9mR4Q=
-github.com/charmbracelet/ultraviolet v0.0.0-20261216112014-4a8c41abade1 h1:Z9ApCiNzFXqSzJWAdwXOrss2LNM00b6X+I7yx+7QAdk=
-github.com/charmbracelet/ultraviolet v0.0.0-20261216112014-4a8c41abade1/go.mod h1:aJDVk+WOVM1K04rdc/71PMPoUGfjxjhvXfP3Pjz1Zio=
-github.com/charmbracelet/x/ansi v0.12.2 h1:T/us5aJ67sybCnXMHAE4cnt2CuWANO4LhTT2Lj4Nx9g=
-github.com/charmbracelet/x/ansi v0.12.2/go.mod h1:VriA6uP9b0coGYbav+i7CTkODxogU13dbMUUOcG9z4c=
+github.com/charmbracelet/ultraviolet v0.0.0-20261229074204-f495e02b24d4 h1:LeJ1+SNKQfdAX2om1PI2TuZ/j4iMGjZccksuK2eX+go=
+github.com/charmbracelet/ultraviolet v0.0.0-20261229074204-f495e02b24d4/go.mod h1:3WVhFXY9q6Me6BgD5jBUGX89Qh3f/smPTjU/pM5cojM=
+github.com/charmbracelet/x/ansi v0.12.4 h1:gK+wZFL1E6QmKvBWPz7ZSgfJ7efBAf6j+W93oxY/tNY=
+github.com/charmbracelet/x/ansi v0.12.4/go.mod h1:VriA6uP9b0coGYbav+i7CTkODxogU13dbMUUOcG9z4c=
 github.com/charmbracelet/x/exp/golden v0.0.0-20241212170349-ad4b7ae0f25f h1:UytXHv0UxnsDFmL/7Z9Q5SBYPwSuRLXHbwx+6LycZ2w=
 github.com/charmbracelet/x/exp/golden v0.0.0-20241212170349-ad4b7ae0f25f/go.mod h1:wDlXFlCrmJ8J+swcL/MnGUuYnqgQdW9rhSD61oNMb6U=
 github.com/charmbracelet/x/exp/ordered v0.1.0 h1:55/qLwjIh0gL0Vni+QAWk7T/qRVP6sBf+2agPBgnOFE=
