@@ -6,10 +6,10 @@ require (
 	charm.land/bubbletea/v2 v2.4.2
 	github.com/0magnet/afero v1.15.1-0.20261003211811-482680d00992
 	github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a
-	github.com/0magnet/desk v0.0.3-0.20261229135448-557718191f74
-	github.com/0magnet/desk/panes v0.0.1-0.20261229135448-557718191f74
-	github.com/0magnet/pisano v0.0.0-20261229134339-6c9ed312a61e
-	github.com/0magnet/websh v0.0.1-0.20261229134735-3a0ecc43f824
+	github.com/0magnet/desk v0.0.3-0.20261230130739-307e923e41d9
+	github.com/0magnet/desk/panes v0.0.1-0.20261230130739-307e923e41d9
+	github.com/0magnet/pisano v0.0.0-20261230125851-4a262c756a0a
+	github.com/0magnet/websh v0.0.1-0.20261230130233-03b1c38d545b
 	github.com/charmbracelet/colorprofile v0.4.3
 	github.com/fatih/color v1.19.0
 	mvdan.cc/sh/v3 v3.15.0
@@ -18,7 +18,7 @@ require (
 require (
 	github.com/0magnet/bottle v0.0.1-0.20261227191616-cd497bcd4e7d // indirect
 	github.com/0magnet/u-root v0.16.1-0.20261223200536-a9545dcd90f3 // indirect
-	github.com/0magnet/winbox-go v0.0.1-0.20261229134504-47874856f67e // indirect
+	github.com/0magnet/winbox-go v0.0.1-0.20261230125948-e2ba8362cf32 // indirect
 	github.com/0magnet/xterm-go v0.0.1-0.20261227102636-f2e36c7e4839 // indirect
 	github.com/benhoyt/goawk v1.34.0 // indirect
 	github.com/bits-and-blooms/bitset v1.30.3 // indirect
@@ -48,7 +48,7 @@ require (
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/spf13/cobra v1.10.2 // indirect
 	github.com/spf13/pflag v1.1.0 // indirect
-	github.com/xo/terminfo v1.4.0 // indirect
+	github.com/xo/terminfo v1.7.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/term v0.49.0 // indirect
